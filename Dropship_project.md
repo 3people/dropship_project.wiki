@@ -3,6 +3,6 @@
   language : c  
   project : android app  
   github page :   
-* [이세명] (3people.github.io)  
+* [이세명] (https://3people.github.io)  
 * [이정규] (JeongGod.github.io)
 * [최준] (prodroper.github.io)  
