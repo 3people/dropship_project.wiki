@@ -1,7 +1,7 @@
 * team : dropship  
 * teammate : Lee se myeong, Lee jeong gyu, Choi joon  
-* language : c  
-* project : android app  
+* language : Python
+* project : gomoku
 * github page :   
 * [이세명] (https://3people.github.io)  
 * [이정규] (https://JeongGod.github.io)
